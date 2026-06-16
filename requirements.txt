@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+numpy
+scikit-learn
+pypdf
+httpx
+pytest
