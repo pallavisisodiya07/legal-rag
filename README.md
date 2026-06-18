@@ -1,7 +1,7 @@
 # Legal Document Intelligence System
 
-A Retrieval-Augmented Generation (RAG) application that answers plain-English
-questions about a legal document — a lease, contract, or notice — using **only**
+A Retrieval-Augmented Generation (RAG) application that answers plain English
+questions about a legal document a lease, contract, or notice  using **only**
 the text of that document, and **citing** the passages it relied on. If the
 answer is not in the document, it says so instead of guessing (*cite-or-abstain*).
 
